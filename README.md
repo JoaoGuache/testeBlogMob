@@ -1,8 +1,8 @@
-# Relatório de Teste - mobapps.com.br
+# Relatório de Teste - blog.mobapps.com.br/
 
 > Projeto: Testes Manuais de Interface e Usabilidade
 >
-> Site testado: mobapps.com.br
+> Site testado: blog.mobapps.com.br/
 >
 > Tipo de teste: Manual
 >
