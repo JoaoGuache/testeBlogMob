@@ -41,7 +41,7 @@ Foram executados cenários de teste cobrindo:
 | Modulo | Menu Superior |
 | Severidade | Media |
 | Prioridade | Alta |
-| Ambiente | Navegador Google |
+| Ambiente | Chrome |
 
 ### Passos para reproduzir
 
@@ -67,7 +67,7 @@ Nenhuma acao e reproduzida ao clicar no campo.
 | Modulo | Menu Superior |
 | Severidade | Media |
 | Prioridade | Alta |
-| Ambiente | Navegador Google |
+| Ambiente | Chrome |
 
 ### Passos para reproduzir
 
