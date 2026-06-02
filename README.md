@@ -67,7 +67,7 @@ Nenhuma acao e reproduzida ao clicar no campo.
 | Modulo | Menu Superior |
 | Severidade | Media |
 | Prioridade | Alta |
-| Ambiente | Chrome |
+| Ambiente |Chrome |
 
 ### Passos para reproduzir
 
@@ -93,7 +93,7 @@ Nenhuma acao e reproduzida ao clicar no campo.
 | Modulo | Menu Superior |
 | Severidade | Media |
 | Prioridade | Media |
-| Ambiente | Chrome |
+| Ambiente |Chrome |
 
 ### Passos para reproduzir
 
